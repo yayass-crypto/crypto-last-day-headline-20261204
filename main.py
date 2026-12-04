@@ -12,12 +12,14 @@ obituary opener, no "buy the dip", no Satoshi-pays-for-the-funeral, no
 
 Chosen over five other drafts by structured judging against the exact
 kit brief (on-subject > funniest > sharpest > headline voice > one line):
-it tied the Groq stand-in round-robin at 6 game-wins with the two other
-finalists, then won the manual tiebreak 2/2 (beat the IRS condolence-card
-line on headline voice and story depth, beat the "still charging gas"
-line by avoiding the stale "dies at 17" opener), and beat 4 of the 5
-strongest live field lines (losing only, by a hair, to the "in lieu of
-flowers, send real money" obituary).
+the Groq stand-in round-robin (gpt-oss-120b, both orders per game) tied
+the three finalists at 6 game-wins each before hitting Groq's HTTP 429
+rate limit — hard stop, no retries — and the manual tiebreak on the exact
+brief went 2/2 for this line (beat the IRS condolence-card line on
+headline voice and story depth, beat the "still charging gas" line by
+avoiding the stale "dies at 17" opener). Against the 5 strongest live
+field lines it won 4/5, losing only, by a hair, to the "in lieu of
+flowers, send real money" obituary.
 
 Only the Python standard library is used. No network access, no input
 files. The program checks the line against the gate (1-200 characters,
